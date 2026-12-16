@@ -2,7 +2,7 @@ name: Yuki 24/7 Facebook Scanner
 
 on:
   schedule:
-    - cron: '*/10 0-16 * * *'
+- cron: '*/30 0-16 * * *' # Chạy mỗi 30 phút từ 07:00 đến 23:30 giờ VN
   workflow_dispatch:
 
 permissions:
